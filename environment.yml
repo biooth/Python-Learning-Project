@@ -1,23 +1,19 @@
-name: base
+name: pybio
 channels:
   - conda-forge
 dependencies:
-  - ca-certificates>=2026.10.19
-  - certifi>=2026.10.19
-  - conda>=26.9.4
-  - ipywidgets
+  - python=3.12
   - jupyterlab
-  - mamba>=2.9.0
-  - matplotlib
-  - miniforge_console_shortcut=3
   - numpy
   - pandas
-  - pip>=26.2.2
-  - pytest
-  - python=3.14
-  - scikit-learn
-  - scipy
+  - matplotlib
   - seaborn
+  - scipy
   - statsmodels
-
-prefix: "C:\\Users\\alexa\\miniforge3"
+  - scikit-learn
+  - pytest
+  - ipywidgets
+  # Add each library in the week you install it (see the learning plan):
+  # week 8 pytorch; week 9 biopython; week 10 rdkit;
+  # week 11 scanpy python-igraph leidenalg; week 12 lifelines;
+  # week 13 nibabel nilearn; week 14 mne
