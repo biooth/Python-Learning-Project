@@ -1,0 +1,23 @@
+name: base
+channels:
+  - conda-forge
+dependencies:
+  - ca-certificates>=2026.10.19
+  - certifi>=2026.10.19
+  - conda>=26.9.4
+  - ipywidgets
+  - jupyterlab
+  - mamba>=2.9.0
+  - matplotlib
+  - miniforge_console_shortcut=3
+  - numpy
+  - pandas
+  - pip>=26.2.2
+  - pytest
+  - python=3.14
+  - scikit-learn
+  - scipy
+  - seaborn
+  - statsmodels
+
+prefix: "C:\\Users\\alexa\\miniforge3"

@@ -1,11 +1,7 @@
 __pycache__/
 *.pyc
-.venv/
-venv/
 .ipynb_checkpoints/
 .env
-.DS_Store
-# large data files: keep these out of git
 data/raw/
 *.nii
 *.nii.gz
